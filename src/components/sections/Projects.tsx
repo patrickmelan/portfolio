@@ -6,9 +6,6 @@ import { Badge } from "@/components/ui/badge";
 import Image from "next/image";
 import projects from "../text/Projects";
 import SectionHeading from "./SectionHeading";
-import { Barlow_Condensed } from "next/font/google";
-
-const condensed = Barlow_Condensed({ subsets: ["latin"], weight: ["800"] });
 
 const Projects = () => {
   return (
@@ -67,11 +64,6 @@ const Projects = () => {
                       <ArrowUpRight className="h-4 w-4 shrink-0 translate-y-0.5 transition-transform group-hover/item:-translate-y-0.5 group-hover/item:translate-x-0.5" />
                     )}
                   </span>
-                  {project.status && (
-                    <span className={`${condensed.className} ml-2.5 inline-block translate-y-[-2px] bg-[#ffd400] px-1.5 py-0.5 align-middle text-[13px] font-extrabold uppercase leading-none tracking-wide text-black`}>
-                      {project.status}
-                    </span>
-                  )}
                 </h3>
 
                 <p className="mt-2 text-sm leading-relaxed text-slate-400">
