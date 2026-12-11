@@ -4,7 +4,7 @@ import { motion } from "framer-motion";
 import { Github, Linkedin, Mail } from "lucide-react";
 import { useEffect, useState } from "react";
 
-const TITLES = ["Student, Founder, and Engineer"];
+const TITLES = ["Student & Engineer"];
 
 const SOCIALS = [
   { icon: Github, href: "https://github.com/patrickmelan", label: "GitHub" },
